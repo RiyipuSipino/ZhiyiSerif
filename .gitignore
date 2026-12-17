@@ -1,0 +1,22 @@
+# 預設忽略所有檔案與資料夾
+/*
+!/.gitignore
+
+# 保留 release 檔案（僅根目錄）
+!/LICENSE.md
+!/README.md
+!/說明書.pdf
+
+# 保留最新版 8 個 TTF（各字重）
+!/ZhiyiSerif-Regular.ttf
+!/ZhiyiSerif-Medium.ttf
+!/ZhiyiSerif-SemiBold.ttf
+!/ZhiyiSerif-Bold.ttf
+!/ZhiyiSlabSerif-Regular.ttf
+!/ZhiyiSlabSerif-Medium.ttf
+!/ZhiyiSlabSerif-SemiBold.ttf
+!/ZhiyiSlabSerif-Bold.ttf
+
+# 保留效果圖資料夾及其全部內容
+!/效果圖/
+!/效果圖/**
