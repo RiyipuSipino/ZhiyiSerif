@@ -7,11 +7,13 @@
 !/README.md
 !/說明書.pdf
 
-# 保留最新版 8 個 TTF（各字重）
+# 保留最新版 10 個 TTF（各字重）
+!/ZhiyiSerif-Light.ttf
 !/ZhiyiSerif-Regular.ttf
 !/ZhiyiSerif-Medium.ttf
 !/ZhiyiSerif-SemiBold.ttf
 !/ZhiyiSerif-Bold.ttf
+!/ZhiyiSlabSerif-Light.ttf
 !/ZhiyiSlabSerif-Regular.ttf
 !/ZhiyiSlabSerif-Medium.ttf
 !/ZhiyiSlabSerif-SemiBold.ttf
